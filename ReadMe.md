@@ -1,8 +1,8 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
+> Student Name: **Jamshid Rasulov/jamshid1789**
 
-![Website Screenshot](./docs/images/screenshot.png)
+![Website Screenshot](./docs/images/jamrasulov-website.png)
 
 In this assignment, you will demonstrate your ability to
 
